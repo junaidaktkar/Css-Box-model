@@ -1,0 +1,58 @@
+
+.parent{
+    /* background-color: antiquewhite; */
+    padding: 10px;
+    /* margin: auto; */
+
+}
+
+.child1{
+    display: inline-block;
+    /* border-style: solid; */
+    border: 100px 50px 100px 50px;
+
+    width: 250px;
+    border-color: red;
+    padding: 40px;
+        
+}
+#img{
+    width: 100%;
+    /* border:  100px 50px 100px 50px; */
+    
+}
+.child2{
+    display: inline-block;
+    /* border-style: solid; */
+    width: 250px;
+    padding: 15px ;
+    
+    border: 100px 50px 100px 50px;
+    /* border-color: rgb(236, 218, 218); */
+}
+#img2{
+    width: 95%;
+    display: inline-block;
+}
+.child3{
+    display: inline-block;
+    /* border-style: solid; */
+    width: 250px;
+     padding: 20px;
+    border: 100px 50px 100px 50px;
+    border-color: red;
+}
+#img3{
+    width: 100%;
+}
+.child4{
+    display: inline-block;
+    /* border-style: solid; */
+    width: 250px;
+     padding: 20px;
+    border: 100px 50px 100px 50px;
+    border-color: red;
+}
+#img4{
+    width: 100%;
+}
